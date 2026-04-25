@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "imgcrush"
-version = "1.0.0"
-description = "Batch image compression and format conversion for macOS"
+version = "1.1.0"
+description = "Cross-platform batch image compression and format conversion (macOS/Windows/Linux)"
 requires-python = ">=3.9"
 dependencies = [
     "typer>=0.12.0",
